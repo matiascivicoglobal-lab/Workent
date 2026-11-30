@@ -416,6 +416,14 @@ docker compose logs -f
 **Opción C — GitHub Actions** (gratis, sin instalar nada, se configura
 entero desde el navegador):
 
+> **Está apagado.** La corrida automática se desactivó porque el radar corre
+> en la computadora, donde además funcionan Zonaprop y Facebook. Sin los
+> secrets cargados, el workflow fallaba cada hora y mandaba un mail cada vez.
+> Para volver a prenderlo: cargá los secrets (paso 1 de abajo) y descomentá
+> las líneas de `schedule` en los dos archivos de `.github/workflows/`.
+> Mientras tanto podés correrlo a mano cuando quieras, desde la pestaña
+> *Actions* → *Run workflow*.
+
 Hay dos workflows:
 
 - `.github/workflows/radar.yml` — escanea cada hora y te avisa.

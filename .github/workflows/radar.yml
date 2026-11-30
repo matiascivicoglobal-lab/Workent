@@ -1,13 +1,27 @@
 name: Radar Inmuebles
 
-# OJO: GitHub solo ejecuta los cron de la RAMA POR DEFECTO del repositorio.
-# Si este archivo vive en otra rama, el botón "Run workflow" anda igual,
-# pero la corrida automática cada hora NO.
+# ===========================================================================
+#  APAGADO: no corre solo.
+#
+#  Se desactivó la corrida automática porque el radar está andando en la
+#  computadora (donde además funcionan Zonaprop y Facebook, que acá no).
+#  Sin los secrets cargados este workflow fallaba cada hora y mandaba mail.
+#
+#  PARA VOLVER A PRENDERLO, dos cosas:
+#    1. Cargá los secrets en el repositorio:
+#       Settings → Secrets and variables → Actions → New repository secret
+#         TELEGRAM_TOKEN     el token que te dio @BotFather
+#         TELEGRAM_CHAT_ID   el número de tu chat
+#    2. Descomentá las dos líneas de "schedule" de acá abajo.
+#
+#  OJO: el cron solo funciona si este archivo está en la rama por defecto
+#  del repositorio.
+# ===========================================================================
 
 on:
-  schedule:
-    - cron: "17 * * * *"      # cada hora, en el minuto 17 (el :00 está siempre congestionado)
-  workflow_dispatch:           # también a mano, desde la pestaña Actions
+  # schedule:
+  #   - cron: "17 * * * *"      # cada hora, en el minuto 17
+  workflow_dispatch:           # a mano, desde la pestaña Actions
 
 concurrency:
   group: radar
