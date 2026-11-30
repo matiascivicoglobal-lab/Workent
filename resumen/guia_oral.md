@@ -151,6 +151,20 @@ Todo lo demás son piezas de esa cadena:
 
 **Arranque:** "El presupuesto es una herramienta de **planeamiento y de control** que permite prever y controlar las actividades en el eje del tiempo. Es un **plan de acción cuantificado**."
 
+### ⚠️ "¿Qué viene ANTES del presupuesto?" — tiene dos lecturas, cubrí las dos
+
+**(a) En la cadena del planeamiento → primero el PLANEAMIENTO ESTRATÉGICO.**
+> **Planeamiento estratégico → Presupuesto de largo plazo → Presupuesto anual.**
+- **Planeamiento estratégico:** proyección del negocio, formalización de expectativas futuras y estrategias básicas.
+- **Presupuesto de largo plazo:** la **expresión cuantificada** del planeamiento estratégico — detalle del plan de acción y asignación de fondos y activos.
+- **Presupuesto anual:** plan de acción anual cuantificado, en estrecha relación con el de largo plazo y con actualización dentro del año.
+
+*Dato que refuerza la respuesta:* en la **pirámide del planeamiento** el presupuesto es el **tercer nivel**, debajo del **estratégico** (alta dirección, define el horizonte) y del **táctico** (gerentes y mandos medios). El nivel presupuesto está a cargo de los administradores, **para cumplir la estrategia impulsada por el nivel alto**.
+
+> **La razón, en una frase:** *"Primero se define el rumbo en palabras y recién después se lo traduce a números. No se puede presupuestar lo que todavía no se decidió."*
+
+**(b) Dentro del presupuesto integrado → primero el PRESUPUESTO DE VENTAS** (bloque 10). Y si la pregunta es por el **ciclo presupuestario**, lo primero son las **directrices generales**, que se elaboran sobre la base de la planificación estratégica y bajan **en cascada**.
+
 **El objetivo, en una frase:** *"Convertir el plan expresado en palabras en un plan expresado en números."* Es decir, **monetizar la planificación**.
 
 **Las tres variables del control (memorizá los pares):**
@@ -168,7 +182,9 @@ Todo lo demás son piezas de esa cadena:
 
 ## 10. LA SECUENCIA DEL PRESUPUESTO OPERATIVO
 
-**Arranque:** "Todo arranca en ventas, porque es el punto de partida de la presupuestación integral."
+**Arranque:** "Todo arranca en ventas, porque es **el punto de partida de la presupuestación integral**."
+
+*Por qué ventas y no producción:* porque es el presupuesto de ventas el que determina **el volumen de unidades a entregar de cada producto**, desagregado por mes. Recién al contrastar esa demanda con la **capacidad productiva** se define la política de inventarios y se puede presupuestar la producción.
 
 **Decila como una cadena:**
 **Ventas → Producción → (Materia prima + Mano de obra directa + Carga fabril) → Costo de ventas**, y en paralelo desde ventas salen los **gastos de operación**. Al final:
@@ -352,6 +368,8 @@ Y la cadena contada como historia: *"Capacito a la gente, entonces mejoran los p
 | "Diferencia entre estrategia y táctica" | Qué/por qué vs. cómo → y después los tres niveles con plazos. |
 | "¿Qué es el triángulo del fraude?" | Los tres elementos → y cerrá diciendo que se ataca la **oportunidad** porque es el único controlable. |
 | "¿Para qué sirve el presupuesto?" | "Convertir el plan expresado en palabras en un plan expresado en números" → después las 3 variables. |
+| **"¿Qué viene antes que el presupuesto?"** | **El planeamiento estratégico** → después la cadena: estratégico → presupuesto de largo plazo → presupuesto anual. Cerrá con "no se puede presupuestar lo que todavía no se decidió". |
+| "¿Cuál es el primer presupuesto que se hace?" | **El de ventas**, porque determina el volumen a entregar y de ahí sale todo lo demás. |
 | "Diferencia entre índice, ratio y magnitud" | Las tres preguntas: ¿cuánto me desvío? ¿cuánto rinde X sobre Y? ¿cuánto hay? |
 | "VAN y TIR" | Uno en pesos, el otro en porcentaje → después la regla de decisión. |
 | "Tablero de control vs. Balanced Scorecard" | Diagnóstico vs. gestión estratégica → cerrá con la analogía del auto y el GPS. |
